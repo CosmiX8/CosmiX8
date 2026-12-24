@@ -38,7 +38,7 @@ The technologies I have worked with include:
 
 I am continuing to improve my confidence with these technologies and develop my understanding through practical experience.
 
-## ## 📌 Featured GitHub Projects
+## 📌 Featured GitHub Projects
 
 I enjoy putting my technical knowledge into practice through projects that challenge me to think creatively, develop programming skills and improve my problem solving abilities. My projects include university coursework and independent game development, giving me opportunities to explore different areas of software development.
 
